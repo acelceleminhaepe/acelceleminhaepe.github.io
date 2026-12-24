@@ -1,0 +1,749 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>非洲第一黑美人_非洲第一黑美人风采_非洲第一黑美人时尚年鉴</title>
+<meta name="description" content="非洲第一黑美人品牌官网：聚焦非洲第一黑美人的风格档案、时尚年鉴与影像特辑，呈现非洲第一黑美人的气质、造型与高光瞬间。">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --ink:#171226;
+  --ink-2:#2c2440;
+  --paper:#f5f2fb;
+  --card:#ffffff;
+  --brand:#6d28d9;
+  --brand-2:#c026d3;
+  --gold:#e0a53d;
+  --muted:#5b5470;
+  --line:#e3ddf2;
+  --radius:18px;
+  --shadow:0 10px 30px rgba(45,28,92,.12);
+  --shadow-lg:0 20px 50px rgba(45,28,92,.20);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--paper);
+  line-height:1.75;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+h1,h2,h3{line-height:1.25;margin:0 0 .6rem;letter-spacing:.01em}
+p{margin:0 0 1rem}
+.wrap{width:min(1180px,92vw);margin-inline:auto}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;z-index:99}
+.skip:focus{left:1rem;top:1rem;border-radius:8px}
+
+/* ===== header ===== */
+header.site{
+  position:sticky;top:0;z-index:50;
+  background:rgba(245,242,251,.86);
+  backdrop-filter:blur(14px);
+  border-bottom:1px solid var(--line);
+}
+.navbar{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.85rem 0}
+.logo{display:flex;align-items:center;gap:.6rem;font-weight:800;font-size:clamp(1rem,2.4vw,1.28rem);letter-spacing:.02em}
+.logo .mark{
+  width:2.2rem;height:2.2rem;border-radius:50%;
+  background:radial-gradient(circle at 30% 25%,#f6c8f7,#c026d3 45%,#4c1d95 100%);
+  display:grid;place-items:center;color:#fff;font-size:.85rem;font-weight:900;
+  box-shadow:0 6px 16px rgba(109,40,217,.35);
+}
+.nav-links{display:flex;gap:.35rem;align-items:center;list-style:none;margin:0;padding:0}
+.nav-links a{
+  display:inline-block;padding:.45rem .8rem;border-radius:999px;font-size:.95rem;color:var(--ink-2);
+  transition:background .25s ease,color .25s ease;
+}
+.nav-links a:hover,.nav-links a:focus-visible{background:#e9e2fb;color:var(--brand);outline:none}
+.nav-links a:focus-visible{box-shadow:0 0 0 3px rgba(109,40,217,.35)}
+.nav-cta{
+  background:linear-gradient(120deg,var(--brand),var(--brand-2));color:#fff!important;
+  padding:.5rem 1rem!important;border-radius:999px;font-weight:600;
+  box-shadow:0 8px 20px rgba(109,40,217,.28);
+}
+.nav-cta:hover{filter:brightness(1.08)}
+.burger{
+  display:none;width:2.6rem;height:2.6rem;border-radius:12px;border:1px solid var(--line);
+  background:var(--card);cursor:pointer;align-items:center;justify-content:center;flex-direction:column;gap:.28rem;
+}
+.burger span{display:block;width:1.15rem;height:2px;background:var(--ink);border-radius:2px;transition:transform .25s ease,opacity .25s ease}
+.burger[aria-expanded="true"] span:nth-child(1){transform:translateY(6px) rotate(45deg)}
+.burger[aria-expanded="true"] span:nth-child(2){opacity:0}
+.burger[aria-expanded="true"] span:nth-child(3){transform:translateY(-6px) rotate(-45deg)}
+
+/* ===== hero ===== */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(circle at 82% 12%,rgba(192,38,211,.28),transparent 55%),
+    radial-gradient(circle at 8% 88%,rgba(224,165,61,.26),transparent 52%),
+    linear-gradient(140deg,#1b1230 0%,#2e1b4d 48%,#40206b 100%);
+  color:#fff;
+  padding:clamp(2.6rem,6vw,4.6rem) 0 clamp(2.4rem,5vw,4rem);
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background-image:radial-gradient(rgba(255,255,255,.09) 1px,transparent 1px);
+  background-size:26px 26px;pointer-events:none;
+}
+.hero-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(1.6rem,4vw,3rem);align-items:center;position:relative;z-index:1}
+.kicker{
+  display:inline-flex;align-items:center;gap:.5rem;
+  font-size:.8rem;letter-spacing:.18em;text-transform:uppercase;
+  padding:.35rem .9rem;border-radius:999px;
+  background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.22);
+  margin-bottom:1rem;
+}
+.hero h1{
+  font-size:clamp(1.9rem,5.2vw,3.35rem);
+  font-weight:900;letter-spacing:.02em;
+  text-shadow:0 6px 26px rgba(0,0,0,.28);
+}
+.hero h1 em{font-style:normal;color:var(--gold)}
+.hero p.lead{font-size:clamp(1rem,1.8vw,1.14rem);color:#e6def7;max-width:34em}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.4rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.5rem;cursor:pointer;
+  padding:.78rem 1.5rem;border-radius:999px;font-size:.98rem;font-weight:700;
+  border:1px solid transparent;transition:transform .22s ease,box-shadow .22s ease,background .22s ease;
+  font-family:inherit;
+}
+.btn-primary{background:linear-gradient(120deg,var(--brand-2),var(--gold));color:#1b1230;box-shadow:0 12px 28px rgba(192,38,211,.35)}
+.btn-primary:hover{transform:translateY(-3px);box-shadow:0 18px 34px rgba(192,38,211,.45)}
+.btn-ghost{background:rgba(255,255,255,.08);color:#fff;border-color:rgba(255,255,255,.35)}
+.btn-ghost:hover{background:rgba(255,255,255,.18);transform:translateY(-3px)}
+.btn:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+.hero-figure{
+  border-radius:26px;overflow:hidden;border:1px solid rgba(255,255,255,.28);
+  box-shadow:var(--shadow-lg);
+  transform:rotate(1.2deg);
+  background:#241a3c;
+}
+.hero-figure img{aspect-ratio:4/5;object-fit:cover;width:100%}
+.hero-stats{display:flex;flex-wrap:wrap;gap:1.6rem;margin-top:2rem;list-style:none;padding:0}
+.hero-stats li{min-width:6.5rem}
+.hero-stats strong{display:block;font-size:1.5rem;font-weight:900;color:var(--gold);line-height:1.2}
+.hero-stats span{font-size:.82rem;color:#cfc5e6}
+
+/* ===== sections ===== */
+section{padding:clamp(2.6rem,5.5vw,4.2rem) 0}
+.sec-head{max-width:60ch;margin-bottom:2rem}
+.sec-head .tag{display:inline-block;font-size:.76rem;letter-spacing:.2em;color:var(--brand);font-weight:800;text-transform:uppercase;margin-bottom:.4rem}
+.sec-head h2{font-size:clamp(1.4rem,3.2vw,2rem);font-weight:800}
+.sec-head p{color:var(--muted);margin-bottom:0}
+
+/* about */
+.about-band{background:linear-gradient(180deg,#fbf9ff,#efe9fa)}
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.6rem,4vw,3rem);align-items:center}
+.about-grid figure{margin:0;border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow)}
+.about-grid figure img{aspect-ratio:16/11;object-fit:cover;transition:transform .6s ease}
+.about-grid figure:hover img{transform:scale(1.06)}
+.about-list{list-style:none;padding:0;margin:1.2rem 0 0;display:grid;gap:.75rem}
+.about-list li{display:grid;grid-template-columns:auto 1fr;gap:.8rem;align-items:start;font-size:.97rem}
+.about-list .dot{
+  width:1.6rem;height:1.6rem;border-radius:50%;flex:none;margin-top:.28rem;
+  background:linear-gradient(120deg,var(--brand),var(--brand-2));color:#fff;
+  display:grid;place-items:center;font-size:.78rem;font-weight:800;
+}
+
+/* filter + cards */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.6rem}
+.chip{
+  border:1px solid var(--line);background:var(--card);color:var(--ink-2);
+  padding:.42rem 1.05rem;border-radius:999px;font-size:.88rem;font-weight:600;cursor:pointer;
+  transition:all .22s ease;font-family:inherit;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand);transform:translateY(-2px)}
+.chip[aria-pressed="true"]{background:linear-gradient(120deg,var(--brand),var(--brand-2));color:#fff;border-color:transparent;box-shadow:0 8px 20px rgba(109,40,217,.28)}
+.chip:focus-visible{outline:3px solid rgba(109,40,217,.4);outline-offset:2px}
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:1.4rem}
+.card{
+  background:var(--card);border-radius:var(--radius);overflow:hidden;
+  border:1px solid var(--line);box-shadow:0 4px 14px rgba(45,28,92,.06);
+  display:flex;flex-direction:column;
+  transition:transform .3s ease,box-shadow .3s ease,border-color .3s ease;
+}
+.card:hover,.card:focus-within{transform:translateY(-8px);box-shadow:var(--shadow-lg);border-color:#cdbdf5}
+.card .thumb{position:relative;overflow:hidden;aspect-ratio:4/3;background:#e9e2fb}
+.card .thumb img{width:100%;height:100%;object-fit:cover;transition:transform .6s ease}
+.card:hover .thumb img{transform:scale(1.08)}
+.card .badge{
+  position:absolute;left:.85rem;top:.85rem;font-size:.72rem;font-weight:800;
+  padding:.28rem .7rem;border-radius:999px;background:rgba(23,18,38,.78);color:#fff;backdrop-filter:blur(6px);
+}
+.card .body{padding:1.1rem 1.15rem 1.25rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.card h3{font-size:1.06rem;font-weight:800}
+.card p{font-size:.9rem;color:var(--muted);margin:0}
+.card .meta{display:flex;align-items:center;justify-content:space-between;margin-top:auto;padding-top:.6rem;border-top:1px dashed var(--line);font-size:.82rem;color:var(--muted)}
+.like-btn{
+  display:inline-flex;align-items:center;gap:.35rem;border:1px solid var(--line);background:#faf8ff;
+  border-radius:999px;padding:.28rem .75rem;font-size:.8rem;font-weight:700;color:var(--ink-2);
+  cursor:pointer;transition:all .22s ease;font-family:inherit;
+}
+.like-btn:hover{border-color:var(--brand);color:var(--brand)}
+.like-btn[aria-pressed="true"]{background:linear-gradient(120deg,#fbe3ff,#fff0d6);border-color:var(--brand-2);color:#a21caf}
+.like-btn .heart{font-size:.95rem;line-height:1}
+.like-btn:focus-visible{outline:3px solid rgba(109,40,217,.4);outline-offset:2px}
+.empty-note{display:none;margin-top:1.4rem;padding:1.1rem 1.3rem;border-radius:14px;background:#fbf4ff;border:1px dashed #d9c8f7;color:var(--muted);font-size:.92rem}
+.empty-note.show{display:block}
+
+/* timeline */
+.timeline-band{background:linear-gradient(160deg,#1b1230,#331d54);color:#fff}
+.timeline-band .sec-head p{color:#cfc5e6}
+.timeline{list-style:none;padding:0;margin:0;display:grid;gap:1rem}
+.timeline li{
+  display:grid;grid-template-columns:5.5rem 1fr;gap:1.1rem;align-items:start;
+  background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.14);
+  border-radius:16px;padding:1.05rem 1.2rem;transition:background .3s ease,transform .3s ease;
+}
+.timeline li:hover{background:rgba(255,255,255,.12);transform:translateX(6px)}
+.timeline .year{font-weight:900;color:var(--gold);font-size:1.05rem;letter-spacing:.03em}
+.timeline h3{font-size:1rem;margin-bottom:.2rem;color:#fff}
+.timeline p{margin:0;font-size:.9rem;color:#cfc5e6}
+
+/* faq */
+.faq{display:grid;gap:.75rem;max-width:56rem}
+details.faq-item{
+  background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden;
+  transition:box-shadow .25s ease,border-color .25s ease;
+}
+details.faq-item[open]{box-shadow:var(--shadow);border-color:#cdbdf5}
+details.faq-item summary{
+  cursor:pointer;padding:1rem 1.2rem;font-weight:700;font-size:.98rem;list-style:none;
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;
+}
+details.faq-item summary::-webkit-details-marker{display:none}
+details.faq-item summary::after{
+  content:"+";font-size:1.25rem;color:var(--brand);font-weight:800;transition:transform .25s ease;flex:none;
+}
+details.faq-item[open] summary::after{transform:rotate(45deg)}
+details.faq-item summary:focus-visible{outline:3px solid rgba(109,40,217,.4);outline-offset:-3px}
+details.faq-item .faq-body{padding:0 1.2rem 1.1rem;color:var(--muted);font-size:.93rem}
+
+/* newsletter */
+.cta-band{
+  background:linear-gradient(120deg,#4c1d95,#a21caf 55%,#d8963a);
+  color:#fff;border-radius:26px;padding:clamp(1.8rem,4vw,3rem);
+  display:grid;grid-template-columns:1.2fr .8fr;gap:1.8rem;align-items:center;
+  box-shadow:var(--shadow-lg);
+  margin-bottom:clamp(2rem,5vw,3.4rem);
+}
+.cta-band h2{font-size:clamp(1.35rem,3vw,1.9rem)}
+.cta-band p{color:#f4e9fb;margin-bottom:0}
+.form-row{display:flex;gap:.6rem;flex-wrap:wrap;margin-top:1rem}
+.form-row input{
+  flex:1 1 12rem;min-width:0;padding:.78rem 1.1rem;border-radius:999px;border:1px solid rgba(255,255,255,.4);
+  background:rgba(255,255,255,.16);color:#fff;font-size:.95rem;font-family:inherit;
+}
+.form-row input::placeholder{color:#eddffa}
+.form-row input:focus{outline:3px solid #ffe1a8;outline-offset:2px;background:rgba(255,255,255,.24)}
+.form-msg{font-size:.86rem;margin-top:.6rem;min-height:1.3em;color:#ffe9bf;font-weight:600}
+
+/* footer */
+footer.site{background:#150f26;color:#c8bfe0;padding:clamp(2.2rem,4vw,3rem) 0 1.4rem}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.8rem}
+footer.site h3{color:#fff;font-size:1rem;margin-bottom:.7rem}
+footer.site ul{list-style:none;padding:0;margin:0;display:grid;gap:.45rem;font-size:.9rem}
+footer.site a:hover{color:#f0d9a5}
+.foot-bottom{
+  margin-top:2rem;padding-top:1.1rem;border-top:1px solid rgba(255,255,255,.12);
+  display:flex;flex-wrap:wrap;gap:.8rem;justify-content:space-between;font-size:.82rem;color:#9d94b8;
+}
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.1rem;z-index:60;
+  width:2.9rem;height:2.9rem;border-radius:50%;border:none;cursor:pointer;
+  background:linear-gradient(120deg,var(--brand),var(--brand-2));color:#fff;font-size:1.05rem;
+  box-shadow:0 10px 24px rgba(109,40,217,.4);opacity:0;transform:translateY(14px);pointer-events:none;
+  transition:opacity .3s ease,transform .3s ease;
+}
+.to-top.show{opacity:1;transform:translateY(0);pointer-events:auto}
+.to-top:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:#221a36;color:#fff;padding:.7rem 1.2rem;border-radius:999px;font-size:.88rem;
+  box-shadow:0 12px 30px rgba(0,0,0,.35);opacity:0;pointer-events:none;transition:all .3s ease;z-index:80;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* ===== responsive ===== */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:2rem}
+  .hero-figure{transform:none;max-width:32rem}
+  .about-grid{grid-template-columns:1fr}
+  .cta-band{grid-template-columns:1fr}
+  .foot-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .burger{display:flex}
+  .nav-links{
+    position:absolute;left:0;right:0;top:100%;
+    flex-direction:column;align-items:stretch;gap:.2rem;
+    background:rgba(255,255,255,.98);border-bottom:1px solid var(--line);
+    padding:.8rem 5vw 1.2rem;box-shadow:0 16px 30px rgba(45,28,92,.14);
+    display:none;
+  }
+  .nav-links.open{display:flex}
+  .nav-links a{padding:.7rem .9rem;border-radius:12px}
+  .navbar{position:relative}
+  .hero-stats{gap:1.2rem}
+  .hero-stats li{min-width:5.4rem}
+  .cards{grid-template-columns:1fr}
+  .timeline li{grid-template-columns:1fr;gap:.35rem}
+  .foot-grid{grid-template-columns:1fr}
+  section{padding:2.2rem 0}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主内容</a>
+
+<header class="site">
+  <div class="wrap navbar">
+    <div class="logo"><span class="mark" aria-hidden="true">非</span><span>非洲第一黑美人</span></div>
+    <button class="burger" id="burger" aria-label="展开导航菜单" aria-expanded="false" aria-controls="navLinks">
+      <span></span><span></span><span></span>
+    </button>
+    <nav aria-label="主导航">
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#profile">风格档案</a></li>
+        <li><a href="#gallery">影像特辑</a></li>
+        <li><a href="#timeline">高光年表</a></li>
+        <li><a href="#faq">常见问答</a></li>
+        <li><a class="nav-cta" href="#subscribe">订阅年鉴</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+  <section class="hero" id="top">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="kicker">STYLE ARCHIVE · 2026</span>
+        <h1>非洲第一黑美人：<em>气场、造型与高光</em>的完整档案</h1>
+        <p class="lead">从红毯造型到日常穿搭，从镜头前的神态到舞台上的节奏，我们用十二组专题记录“非洲第一黑美人”的每一处细节，呈现一种无需解释的自信与光泽。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#gallery">浏览影像特辑</a>
+          <a class="btn btn-ghost" href="#profile">了解风格档案</a>
+        </div>
+        <ul class="hero-stats">
+          <li><strong>12</strong><span>专题特辑</span></li>
+          <li><strong>48</strong><span>造型解析</span></li>
+          <li><strong>6</strong><span>年度关键帧</span></li>
+        </ul>
+      </div>
+      <figure class="hero-figure" style="margin:0">
+        <img src="https://images.unsplash.com/photo-1524504388940-b1c1722653e1?auto=format&fit=crop&w=900&q=80" alt="非洲第一黑美人特辑主视觉：暖光下的侧脸肖像与金属配饰" loading="eager" width="900" height="1125">
+      </figure>
+    </div>
+  </section>
+
+  <section class="about-band" id="profile">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">Profile</span>
+        <h2>风格档案：非洲第一黑美人的整体气质</h2>
+        <p>光泽、轮廓与节奏，是这份档案反复出现的三组线索。它们共同塑造了“非洲第一黑美人”稳定而鲜明的视觉印象。</p>
+      </div>
+      <div class="about-grid">
+        <figure>
+          <img src="https://images.unsplash.com/photo-1531123897727-8f129e1688ce?auto=format&fit=crop&w=1200&q=80" alt="风格档案配图：非洲第一黑美人在自然光下的半身肖像与编织发饰" loading="lazy" width="1200" height="825">
+        </figure>
+        <div>
+          <p>“非洲第一黑美人”从不是单一的一张脸，而是一套可被辨认的表达方式：深邃的肤色在光线下呈现出层次分明的绸缎感，发型的弧度与眉骨的线条形成呼应，金属配饰则以克制的用量点出锋芒。它既出现在红毯的高清镜头里，也出现在街头随手一张的快门中。</p>
+          <p>这份档案把零散的印象整理成可参考的坐标：如何让彩色眼影在深肤色上显出通透，如何用低饱和服装衬托肤色本身的光，如何在镜头前用一个侧身完成整体轮廓的重构。每一个结论都来自具体造型，而不是空泛的形容。</p>
+          <ul class="about-list">
+            <li><span class="dot">1</span><span><strong>色彩逻辑</strong>：高饱和单色与暖金点缀，让肤色成为画面的中心光源。</span></li>
+            <li><span class="dot">2</span><span><strong>轮廓管理</strong>：肩线与下颌角的对比，是造型中最容易被忽略却最有效的部分。</span></li>
+            <li><span class="dot">3</span><span><strong>神态节奏</strong>：视线停顿半秒再给出表情，是非洲第一黑美人镜头语言里的关键习惯。</span></li>
+            <li><span class="dot">4</span><span><strong>材质选择</strong>：缎面、珠光与织物肌理交替出现，避免画面扁平。</span></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="gallery">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">Gallery</span>
+        <h2>影像特辑：按主题筛选造型瞬间</h2>
+        <p>点击下方标签快速筛选，卡片支持点赞标记。每一组特辑都对应一次完整的造型现场记录。</p>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="特辑主题筛选">
+        <button class="chip" data-filter="all" aria-pressed="true">全部</button>
+        <button class="chip" data-filter="red" aria-pressed="false">红毯造型</button>
+        <button class="chip" data-filter="street" aria-pressed="false">街头日常</button>
+        <button class="chip" data-filter="stage" aria-pressed="false">舞台时刻</button>
+        <button class="chip" data-filter="beauty" aria-pressed="false">妆容特写</button>
+      </div>
+
+      <div class="cards" id="cards">
+        <article class="card" data-cat="red">
+          <div class="thumb"><span class="badge">红毯造型</span>
+            <img src="https://images.unsplash.com/photo-1502823403499-6ccfcf4fb453?auto=format&fit=crop&w=800&q=80" alt="红毯造型特辑：非洲第一黑美人深紫缎面礼服与耳饰高光" loading="lazy" width="800" height="600">
+          </div>
+          <div class="body">
+            <h3>深紫缎面长礼服</h3>
+            <p>高反光缎面与几何耳饰组合，让肤色与布料在同一束灯下互相抬升。</p>
+            <div class="meta"><span>特辑 01</span>
+              <button class="like-btn" aria-pressed="false"><span class="heart" aria-hidden="true">♡</span><span class="num">128</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="street">
+          <div class="thumb"><span class="badge">街头日常</span>
+            <img src="https://images.unsplash.com/photo-1488426862026-3ee34a7d66df?auto=format&fit=crop&w=800&q=80" alt="街头日常特辑：非洲第一黑美人驼色风衣与街头光影" loading="lazy" width="800" height="600">
+          </div>
+          <div class="body">
+            <h3>驼色风衣通勤记</h3>
+            <p>低饱和大地色系配利落收腰，走位之间形成稳定的纵向线条。</p>
+            <div class="meta"><span>特辑 02</span>
+              <button class="like-btn" aria-pressed="false"><span class="heart" aria-hidden="true">♡</span><span class="num">96</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="stage">
+          <div class="thumb"><span class="badge">舞台时刻</span>
+            <img src="https://images.unsplash.com/photo-1516726817505-f5ed825624d8?auto=format&fit=crop&w=800&q=80" alt="舞台时刻特辑：非洲第一黑美人在追光灯下的动态剪影" loading="lazy" width="800" height="600">
+          </div>
+          <div class="body">
+            <h3>追光灯下的剪影</h3>
+            <p>动态定格时发丝与织物同时飞扬，打破静态造型的平面感。</p>
+            <div class="meta"><span>特辑 03</span>
+              <button class="like-btn" aria-pressed="false"><span class="heart" aria-hidden="true">♡</span><span class="num">154</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="beauty">
+          <div class="thumb"><span class="badge">妆容特写</span>
+            <img src="https://images.unsplash.com/photo-1529626455594-4ff0802cfb7e?auto=format&fit=crop&w=800&q=80" alt="妆容特写：非洲第一黑美人珠光眼影与唇部金属光泽" loading="lazy" width="800" height="600">
+          </div>
+          <div class="body">
+            <h3>珠光与金属眼妆</h3>
+            <p>珠光色块集中于眼尾，配合金属唇色，是深肤色上最稳妥的高光方案。</p>
+            <div class="meta"><span>特辑 04</span>
+              <button class="like-btn" aria-pressed="false"><span class="heart" aria-hidden="true">♡</span><span class="num">87</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="red">
+          <div class="thumb"><span class="badge">红毯造型</span>
+            <img src="https://images.unsplash.com/photo-1524250502761-1ac6f2e30d43?auto=format&fit=crop&w=800&q=80" alt="红毯造型特辑：非洲第一黑美人挂脖礼服与手臂金属环饰" loading="lazy" width="800" height="600">
+          </div>
+          <div class="body">
+            <h3>挂脖礼服的肩线</h3>
+            <p>挂脖剪裁把注意力引向锁骨与肩线，金属环饰补足手臂的层次。</p>
+            <div class="meta"><span>特辑 05</span>
+              <button class="like-btn" aria-pressed="false"><span class="heart" aria-hidden="true">♡</span><span class="num">112</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="street">
+          <div class="thumb"><span class="badge">街头日常</span>
+            <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=800&q=80" alt="街头日常特辑：非洲第一黑美人浅色针织与编发造型" loading="lazy" width="800" height="600">
+          </div>
+          <div class="body">
+            <h3>浅色针织的呼吸感</h3>
+            <p>柔软的浅色针织与编发形成材质对比，让日常画面保留轻盈。</p>
+            <div class="meta"><span>特辑 06</span>
+              <button class="like-btn" aria-pressed="false"><span class="heart" aria-hidden="true">♡</span><span class="num">73</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="stage">
+          <div class="thumb"><span class="badge">舞台时刻</span>
+            <img src="https://images.unsplash.com/photo-1521146764736-56c929d59c83?auto=format&fit=crop&w=800&q=80" alt="舞台时刻特辑：非洲第一黑美人转身瞬间与裙摆弧线" loading="lazy" width="800" height="600">
+          </div>
+          <div class="body">
+            <h3>转身的裙摆弧线</h3>
+            <p>裙摆的旋转角度与手的落点同步，是舞台片段中最耐看的细节之一。</p>
+            <div class="meta"><span>特辑 07</span>
+              <button class="like-btn" aria-pressed="false"><span class="heart" aria-hidden="true">♡</span><span class="num">101</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="beauty">
+          <div class="thumb"><span class="badge">妆容特写</span>
+            <img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&w=800&q=80" alt="妆容特写：非洲第一黑美人侧逆光下的肤色层次" loading="lazy" width="800" height="600">
+          </div>
+          <div class="body">
+            <h3>侧逆光下的肤色层次</h3>
+            <p>侧逆光把轮廓线勾出来，同时保留了肤色内部的通透过渡。</p>
+            <div class="meta"><span>特辑 08</span>
+              <button class="like-btn" aria-pressed="false"><span class="heart" aria-hidden="true">♡</span><span class="num">65</span></button>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <p class="empty-note" id="emptyNote">该主题下的特辑正在整理中，可切换其他标签继续浏览，或留下邮箱等待更新提醒。</p>
+    </div>
+  </section>
+
+  <section class="timeline-band" id="timeline">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">Timeline</span>
+        <h2>高光年表：把握关键帧的节奏</h2>
+        <p>从首次被镜头记住，到成为造型讨论的固定坐标，这些节点串起了“非洲第一黑美人”的视觉脉络。</p>
+      </div>
+      <ol class="timeline">
+        <li>
+          <span class="year">2019</span>
+          <div>
+            <h3>第一次被完整记录</h3>
+            <p>一组自然光下的肖像进入视野，深肤色与金属配饰的组合首次被反复引用。</p>
+          </div>
+        </li>
+        <li>
+          <span class="year">2021</span>
+          <div>
+            <h3>高饱和单色的确立</h3>
+            <p>整场活动只保留一个主色，让“非洲第一黑美人”的色彩逻辑开始具备辨识度。</p>
+          </div>
+        </li>
+        <li>
+          <span class="year">2023</span>
+          <div>
+            <h3>街拍与镜头的平衡</h3>
+            <p>日常穿搭被纳入主线，街头光影成为造型叙事的一部分。</p>
+          </div>
+        </li>
+        <li>
+          <span class="year">2025</span>
+          <div>
+            <h3>从造型到方法的转变</h3>
+            <p>妆容与轮廓的处理被整理成可复用的方法，被更多创作者参考与讨论。</p>
+          </div>
+        </li>
+        <li>
+          <span class="year">2026</span>
+          <div>
+            <h3>年度档案合辑发布</h3>
+            <p>影像、造型与现场记录汇总为完整档案，成为本年度被检索最多的视觉专题。</p>
+          </div>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">FAQ</span>
+        <h2>常见问答：关于这份档案的几个问题</h2>
+        <p>点击问题即可展开查看，内容随特辑更新持续补充。</p>
+      </div>
+      <div class="faq">
+        <details class="faq-item" open>
+          <summary>这份档案里的造型解析可以照着做吗？</summary>
+          <div class="faq-body">可以。解析围绕色彩、轮廓与材质三个可执行维度展开，不依赖特定产品，改动配色或配饰后依然成立。</div>
+        </details>
+        <details class="faq-item">
+          <summary>为什么非洲第一黑美人的造型偏爱金属配饰？</summary>
+          <div class="faq-body">金属的冷暖反光能与深肤色形成互补的层次，同时在低饱和服装上起到明确的光点作用，减少画面发闷。</div>
+        </details>
+        <details class="faq-item">
+          <summary>特辑中的图片会被替换或更新吗？</summary>
+          <div class="faq-body">会在每个季度末做一次整体校对，补充新的现场记录与评论，旧特辑保留原始版本以便对照。</div>
+        </details>
+        <details class="faq-item">
+          <summary>如何参与年度档案的投稿？</summary>
+          <div class="faq-body">可在下方订阅栏留下邮箱并备注“投稿”，编辑部会在三个工作日内回复具体的素材规格与授权说明。</div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <div class="wrap">
+    <section class="cta-band" id="subscribe">
+      <div>
+        <h2>订阅《非洲第一黑美人》年度档案</h2>
+        <p>每期推送新的特辑、造型拆解与年表更新，不发送无关内容，可随时退订。</p>
+        <form class="form-row" id="subForm" novalidate>
+          <label for="email" class="skip">邮箱地址</label>
+          <input type="email" id="email" name="email" placeholder="请输入你的邮箱地址" autocomplete="email">
+          <button class="btn btn-primary" type="submit">立即订阅</button>
+        </form>
+        <p class="form-msg" id="subMsg" role="status" aria-live="polite"></p>
+      </div>
+      <div>
+        <p style="margin:0;font-size:.92rem;color:#f7edfb">档案名称：非洲第一黑美人 · 年度视觉专题<br>更新频率：每期 1–2 篇<br>内容范围：造型解析、影像记录、高光年表</p>
+      </div>
+    </section>
+  </div>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h3>非洲第一黑美人</h3>
+        <p style="font-size:.9rem;margin:0">以影像与造型记录一条清晰的视觉脉络，呈现非洲第一黑美人的风格档案、红毯瞬间与年度高光。</p>
+      </div>
+      <div>
+        <h3>栏目导航</h3>
+        <ul>
+          <li><a href="#profile">风格档案</a></li>
+          <li><a href="#gallery">影像特辑</a></li>
+          <li><a href="#timeline">高光年表</a></li>
+          <li><a href="#faq">常见问答</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系与说明</h3>
+        <ul>
+          <li>内容校对：档案编辑部</li>
+          <li>更新周期：季度校对</li>
+          <li><a href="#subscribe">订阅年鉴更新</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 非洲第一黑美人 · 风格档案与影像特辑</span>
+      <span>页面内容为视觉与造型主题展示</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"非洲第一黑美人",
+  "url":"https://example.com/",
+  "inLanguage":"zh-CN",
+  "description":"非洲第一黑美人品牌官网：聚焦风格档案、影像特辑与高光年表，呈现非洲第一黑美人的气质与造型细节。",
+  "publisher":{
+    "@type":"Organization",
+    "name":"非洲第一黑美人 档案编辑部"
+  },
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://example.com/?s={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+
+<script>
+(function(){
+  "use strict";
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function toast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2000);
+  }
+
+  /* 移动端导航折叠 */
+  var burger = document.getElementById('burger');
+  var navLinks = document.getElementById('navLinks');
+  burger.addEventListener('click', function(){
+    var open = navLinks.classList.toggle('open');
+    burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+    burger.setAttribute('aria-label', open ? '收起导航菜单' : '展开导航菜单');
+  });
+  navLinks.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      navLinks.classList.remove('open');
+      burger.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* 标签筛选 */
+  var chips = document.querySelectorAll('.chip');
+  var cards = document.querySelectorAll('#cards .card');
+  var emptyNote = document.getElementById('emptyNote');
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      var f = chip.getAttribute('data-filter');
+      var shown = 0;
+      cards.forEach(function(card){
+        var match = (f === 'all') || card.getAttribute('data-cat') === f;
+        card.style.display = match ? '' : 'none';
+        if(match){ shown++; }
+      });
+      emptyNote.classList.toggle('show', shown === 0);
+    });
+  });
+
+  /* 点赞状态与数字变化 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var pressed = btn.getAttribute('aria-pressed') === 'true';
+      var numEl = btn.querySelector('.num');
+      var heart = btn.querySelector('.heart');
+      var n = parseInt(numEl.textContent, 10) || 0;
+      if(pressed){
+        btn.setAttribute('aria-pressed','false');
+        numEl.textContent = String(Math.max(0, n - 1));
+        heart.textContent = '♡';
+      }else{
+        btn.setAttribute('aria-pressed','true');
+        numEl.textContent = String(n + 1);
+        heart.textContent = '♥';
+        toast('已标记为本期最爱');
+      }
+    });
+  });
+
+  /* 订阅表单反馈 */
+  var subForm = document.getElementById('subForm');
+  var subMsg = document.getElementById('subMsg');
+  var emailInput = document.getElementById('email');
+  subForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var v = emailInput.value.trim();
+    var ok = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(v);
+    if(!ok){
+      subMsg.textContent = '邮箱格式似乎不正确，请再检查一次。';
+      subMsg.style.color = '#ffe9bf';
+      emailInput.focus();
+      return;
+    }
+    subMsg.textContent = '订阅成功，年度档案更新将发送至 ' + v;
+    subMsg.style.color = '#ffffff';
+    subForm.reset();
+    toast('订阅成功');
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 520);
+  }, { passive:true });
+  toTop.addEventListener('click', function(){
+    window.scrollTo({ top:0, behavior:'smooth' });
+  });
+})();
+</script>
+</body>
+</html>
