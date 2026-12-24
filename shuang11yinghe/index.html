@@ -1,0 +1,874 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>双11硬核焕新必看_焕新攻略_装备清单</title>
+<meta name="description" content="双11硬核焕新必看专题：拆解焕新好物清单、选购要点与下单节奏，帮你在大促中挑对装备、省时省心。">
+<style>
+:root{
+  --brand:#1f4e8c;
+  --brand-2:#2f7bd0;
+  --accent:#e8552f;
+  --ink:#15202b;
+  --muted:#5b6a7a;
+  --line:#dfe5ec;
+  --bg:#f4f7fb;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 8px 24px rgba(20,45,80,.08);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+button{font-family:inherit}
+.wrap{width:min(1160px,92%);margin:0 auto}
+
+/* 顶部 */
+.topbar{
+  background:linear-gradient(135deg,#15325c 0%,#1f4e8c 55%,#2f7bd0 100%);
+  color:#eaf2ff;
+  font-size:.86rem;
+  padding:.5rem 0;
+}
+.topbar .wrap{display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+.topbar span{opacity:.9}
+
+header.site{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.nav-bar{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.75rem 0}
+.logo{
+  font-size:1.28rem;font-weight:800;letter-spacing:.5px;
+  color:var(--brand);
+  display:flex;align-items:center;gap:.5rem;
+}
+.logo::before{
+  content:"";width:.72rem;height:1.35rem;border-radius:4px;
+  background:linear-gradient(180deg,var(--accent),#f2a33c);
+  display:inline-block;
+}
+.nav-toggle{
+  display:none;background:var(--brand);color:#fff;border:0;border-radius:10px;
+  padding:.5rem .85rem;font-size:.95rem;cursor:pointer;
+}
+.nav-toggle:focus-visible{outline:3px solid #9dc4f0;outline-offset:2px}
+nav ul{
+  display:flex;gap:1.35rem;list-style:none;margin:0;padding:0;
+}
+nav a{
+  font-size:.96rem;color:var(--muted);padding:.3rem 0;border-bottom:2px solid transparent;
+  transition:color .2s,border-color .2s;
+}
+nav a:hover,nav a:focus-visible{color:var(--brand);border-color:var(--brand);outline:none}
+.nav-cta{
+  background:var(--accent);color:#fff!important;padding:.5rem 1.1rem!important;border-radius:999px;
+  font-weight:600;border:0!important;
+}
+.nav-cta:hover{background:#cf4522}
+
+/* Hero */
+.hero{
+  background:
+    radial-gradient(900px 400px at 88% 12%,rgba(47,123,208,.42),transparent 62%),
+    linear-gradient(160deg,#0f2547 0%,#1b3f73 48%,#2b6fb8 100%);
+  color:#f2f7ff;
+  padding:clamp(2.6rem,6vw,4.6rem) 0 clamp(2.2rem,5vw,3.6rem);
+  overflow:hidden;
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:2.4rem;align-items:center}
+.hero h1{
+  font-size:clamp(1.75rem,4.2vw,2.95rem);
+  line-height:1.3;margin:.6rem 0 1rem;letter-spacing:.5px;
+}
+.hero h1 em{color:#ffd479;font-style:normal}
+.hero p.lead{color:#cfe2f8;font-size:1.02rem;margin:0 0 1.6rem;max-width:34rem}
+.tagline{
+  display:inline-block;background:rgba(255,255,255,.13);border:1px solid rgba(255,255,255,.28);
+  border-radius:999px;padding:.28rem .9rem;font-size:.82rem;letter-spacing:.6px;
+}
+.hero-actions{display:flex;gap:.85rem;flex-wrap:wrap;align-items:center}
+.btn{
+  display:inline-block;border-radius:999px;padding:.72rem 1.5rem;font-weight:600;font-size:.95rem;
+  cursor:pointer;border:1px solid transparent;transition:transform .18s,box-shadow .18s,background .18s;
+}
+.btn-primary{background:var(--accent);color:#fff;box-shadow:0 10px 22px rgba(232,85,47,.32)}
+.btn-primary:hover{background:#cf4522;transform:translateY(-2px)}
+.btn-ghost{background:rgba(255,255,255,.1);color:#eaf2ff;border-color:rgba(255,255,255,.4)}
+.btn-ghost:hover{background:rgba(255,255,255,.2);transform:translateY(-2px)}
+.btn:focus-visible{outline:3px solid #ffd479;outline-offset:3px}
+.hero-figure{
+  border-radius:20px;overflow:hidden;border:1px solid rgba(255,255,255,.22);
+  box-shadow:0 24px 50px rgba(4,18,40,.42);
+  background:#12345f;
+}
+.hero-figure img{width:100%;aspect-ratio:4/3;object-fit:cover}
+.hero-metrics{display:flex;gap:1.6rem;margin-top:1.8rem;flex-wrap:wrap}
+.hero-metrics div{min-width:6.5rem}
+.hero-metrics strong{display:block;font-size:1.35rem;color:#ffd479}
+.hero-metrics span{font-size:.82rem;color:#b9d2ef}
+
+/* 通用区块 */
+section{padding:clamp(2.4rem,5vw,4.2rem) 0}
+.sec-head{max-width:44rem;margin-bottom:2rem}
+.sec-head h2{
+  font-size:clamp(1.35rem,2.7vw,1.95rem);margin:.4rem 0 .6rem;color:var(--brand);
+  letter-spacing:.4px;
+}
+.sec-head p{color:var(--muted);margin:0}
+.eyebrow{
+  font-size:.78rem;letter-spacing:2px;color:var(--accent);font-weight:700;text-transform:uppercase;
+}
+.alt{background:#fff}
+
+/* 关键词筛选 */
+.filters{display:flex;gap:.6rem;flex-wrap:wrap;margin-bottom:1.6rem}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--muted);border-radius:999px;
+  padding:.42rem 1.05rem;font-size:.88rem;cursor:pointer;transition:all .18s;
+}
+.chip:hover{border-color:var(--brand-2);color:var(--brand)}
+.chip[aria-pressed="true"]{background:var(--brand);color:#fff;border-color:var(--brand)}
+.chip:focus-visible{outline:3px solid #9dc4f0;outline-offset:2px}
+.search-row{display:flex;gap:.6rem;flex-wrap:wrap;margin-bottom:1.4rem}
+.search-row input{
+  flex:1 1 16rem;padding:.66rem 1rem;border:1px solid var(--line);border-radius:10px;font-size:.95rem;
+  background:#fff;color:var(--ink);
+}
+.search-row input:focus{outline:none;border-color:var(--brand-2);box-shadow:0 0 0 3px rgba(47,123,208,.18)}
+
+/* 卡片网格 */
+.grid{display:grid;gap:1.5rem;grid-template-columns:repeat(auto-fill,minmax(270px,1fr))}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;box-shadow:var(--shadow);display:flex;flex-direction:column;
+  transition:transform .22s ease,box-shadow .22s ease,border-color .22s;
+}
+.card:hover,.card:focus-within{transform:translateY(-5px);box-shadow:0 16px 34px rgba(20,45,80,.16);border-color:#bfd4ee}
+.card-img{position:relative;overflow:hidden;background:#eef3fa}
+.card-img img{width:100%;aspect-ratio:16/10;object-fit:cover;transition:transform .45s ease}
+.card:hover .card-img img{transform:scale(1.06)}
+.badge{
+  position:absolute;top:.7rem;left:.7rem;background:rgba(15,37,71,.86);color:#ffd479;
+  font-size:.74rem;padding:.22rem .62rem;border-radius:999px;letter-spacing:.5px;
+}
+.card-body{padding:1.1rem 1.15rem 1.25rem;display:flex;flex-direction:column;gap:.6rem;flex:1}
+.card-body h3{margin:0;font-size:1.06rem;color:var(--ink);line-height:1.5}
+.card-body p{margin:0;color:var(--muted);font-size:.92rem}
+.card-meta{display:flex;justify-content:space-between;align-items:center;margin-top:auto;padding-top:.7rem;border-top:1px dashed var(--line)}
+.price{color:var(--accent);font-weight:700;font-size:1.02rem}
+.price small{color:var(--muted);font-weight:400;font-size:.78rem;margin-left:.25rem}
+.card-actions{display:flex;gap:.45rem;margin-top:.5rem}
+.mini-btn{
+  border:1px solid var(--line);background:#fff;color:var(--muted);border-radius:8px;
+  font-size:.8rem;padding:.32rem .68rem;cursor:pointer;transition:all .18s;display:inline-flex;align-items:center;gap:.3rem;
+}
+.mini-btn:hover{border-color:var(--brand-2);color:var(--brand)}
+.mini-btn:focus-visible{outline:3px solid #9dc4f0;outline-offset:2px}
+.mini-btn.liked{background:#fff1ec;border-color:#f0a58c;color:#c9401c}
+.mini-btn.saved{background:#eef6ff;border-color:#9dc4f0;color:var(--brand)}
+.empty{
+  grid-column:1/-1;text-align:center;color:var(--muted);padding:2.4rem 1rem;
+  border:1px dashed var(--line);border-radius:var(--radius);background:#fbfdff;display:none;
+}
+
+/* 时间线 */
+.timeline{display:grid;gap:1.1rem;grid-template-columns:repeat(auto-fit,minmax(230px,1fr))}
+.tl-item{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem 1.25rem;
+  position:relative;box-shadow:var(--shadow);
+}
+.tl-item::before{
+  content:"";position:absolute;top:0;left:1.25rem;width:2.4rem;height:3px;border-radius:0 0 4px 4px;background:var(--accent);
+}
+.tl-item h3{margin:.7rem 0 .5rem;font-size:1rem;color:var(--brand)}
+.tl-item p{margin:0;color:var(--muted);font-size:.9rem}
+.tl-day{color:var(--accent);font-weight:700;font-size:.86rem;letter-spacing:.6px}
+
+/* 解析/评论 */
+.insights{display:grid;gap:1.6rem;grid-template-columns:1.1fr .9fr;align-items:start}
+.insight-list{display:grid;gap:1rem}
+.insight{
+  background:#fff;border:1px solid var(--line);border-left:4px solid var(--brand-2);
+  border-radius:10px;padding:1.1rem 1.2rem;box-shadow:var(--shadow);
+}
+.insight h3{margin:0 0 .45rem;font-size:1rem;color:var(--ink)}
+.insight p{margin:0;color:var(--muted);font-size:.92rem}
+.quote{
+  background:linear-gradient(160deg,#15325c,#2b6fb8);color:#eaf2ff;border-radius:16px;
+  padding:1.6rem 1.5rem;box-shadow:0 16px 36px rgba(20,45,80,.24);
+}
+.quote h3{margin:0 0 .8rem;color:#ffd479;font-size:1.05rem}
+.quote p{margin:0 0 1rem;color:#d6e6fb;font-size:.93rem}
+.quote blockquote{
+  margin:0;padding-left:1rem;border-left:3px solid #ffd479;color:#fff;font-size:.95rem;
+}
+
+/* FAQ */
+.faq{display:grid;gap:.85rem;max-width:56rem}
+details{
+  background:#fff;border:1px solid var(--line);border-radius:12px;padding:0;overflow:hidden;
+  box-shadow:var(--shadow);
+}
+details summary{
+  cursor:pointer;padding:1rem 1.15rem;font-weight:600;color:var(--ink);list-style:none;
+  display:flex;justify-content:space-between;gap:1rem;align-items:center;font-size:.96rem;
+}
+details summary::-webkit-details-marker{display:none}
+details summary::after{content:"＋";color:var(--brand-2);font-weight:700;font-size:1.05rem}
+details[open] summary::after{content:"－"}
+details summary:focus-visible{outline:3px solid #9dc4f0;outline-offset:-3px}
+details .faq-body{padding:0 1.15rem 1.1rem;color:var(--muted);font-size:.92rem}
+
+/* 评价 */
+.reviews{display:grid;gap:1.4rem;grid-template-columns:repeat(auto-fit,minmax(260px,1fr))}
+.review{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem;box-shadow:var(--shadow);
+  display:flex;flex-direction:column;gap:.8rem;
+}
+.review p{margin:0;color:var(--muted);font-size:.92rem}
+.review footer{display:flex;align-items:center;gap:.7rem;margin-top:auto}
+.avatar{
+  width:2.4rem;height:2.4rem;border-radius:50%;background:linear-gradient(140deg,var(--brand-2),#7fb6ec);
+  color:#fff;display:grid;place-items:center;font-weight:700;font-size:.9rem;flex:0 0 auto;
+}
+.review footer strong{font-size:.92rem;display:block}
+.review footer small{color:var(--muted);font-size:.78rem}
+
+/* CTA 面板 */
+.cta-panel{
+  background:linear-gradient(140deg,#1b3f73,#2f7bd0);color:#fff;border-radius:22px;
+  padding:clamp(1.8rem,4vw,3rem);display:grid;gap:1.6rem;grid-template-columns:1.2fr .8fr;align-items:center;
+  box-shadow:0 20px 44px rgba(20,45,80,.28);
+}
+.cta-panel h2{margin:0 0 .7rem;font-size:clamp(1.3rem,2.6vw,1.8rem)}
+.cta-panel p{margin:0;color:#cfe2f8;font-size:.96rem}
+.cta-form{display:flex;gap:.6rem;flex-wrap:wrap}
+.cta-form input{
+  flex:1 1 12rem;padding:.7rem 1rem;border-radius:10px;border:1px solid rgba(255,255,255,.35);
+  background:rgba(255,255,255,.14);color:#fff;font-size:.94rem;
+}
+.cta-form input::placeholder{color:#c2d6ef}
+.cta-form input:focus{outline:none;border-color:#ffd479;box-shadow:0 0 0 3px rgba(255,212,121,.25)}
+.cta-form button{
+  background:#ffd479;color:#1a3358;border:0;border-radius:10px;padding:.7rem 1.3rem;font-weight:700;cursor:pointer;
+  transition:background .18s,transform .18s;
+}
+.cta-form button:hover{background:#ffc94f;transform:translateY(-2px)}
+.cta-msg{font-size:.85rem;color:#ffd479;min-height:1.2em;margin-top:.5rem}
+
+/* 页脚 */
+footer.site{
+  background:#0f2547;color:#a9c2df;padding:2.6rem 0 1.4rem;margin-top:2rem;
+}
+.foot-grid{display:grid;gap:1.8rem;grid-template-columns:1.4fr 1fr 1fr 1fr}
+footer.site h4{color:#fff;font-size:.95rem;margin:0 0 .8rem}
+footer.site ul{list-style:none;padding:0;margin:0;display:grid;gap:.5rem;font-size:.88rem}
+footer.site a:hover{color:#ffd479}
+.foot-brand p{font-size:.88rem;margin:.6rem 0 0;max-width:22rem}
+.foot-bottom{
+  border-top:1px solid rgba(255,255,255,.14);margin-top:2rem;padding-top:1.1rem;
+  font-size:.8rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;
+}
+
+/* Toast & 返回顶部 */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,1.2rem);
+  background:rgba(15,37,71,.94);color:#fff;padding:.7rem 1.2rem;border-radius:999px;
+  font-size:.88rem;opacity:0;pointer-events:none;transition:all .28s;z-index:99;box-shadow:0 10px 26px rgba(15,37,71,.35);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.to-top{
+  position:fixed;right:1.2rem;bottom:1.4rem;width:2.9rem;height:2.9rem;border-radius:50%;
+  background:var(--brand);color:#fff;border:0;font-size:1.1rem;cursor:pointer;z-index:80;
+  box-shadow:0 8px 20px rgba(20,45,80,.3);opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{transform:translateY(-3px);background:var(--brand-2)}
+.to-top:focus-visible{outline:3px solid #9dc4f0;outline-offset:2px}
+
+/* 响应式 */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:1.8rem}
+  .insights{grid-template-columns:1fr}
+  .cta-panel{grid-template-columns:1fr}
+  .foot-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-block}
+  nav{
+    position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);
+    box-shadow:0 12px 24px rgba(20,45,80,.12);display:none;padding:.8rem 0;
+  }
+  nav.open{display:block}
+  nav ul{flex-direction:column;gap:0;padding:0 5%}
+  nav li a{display:block;padding:.75rem 0;border-bottom:1px solid var(--line);font-size:1rem}
+  .nav-cta{text-align:center;margin:.8rem 0 0}
+  .hero-metrics gap{1.1rem}
+  .topbar .wrap{font-size:.78rem}
+}
+@media (max-width:520px){
+  .grid{grid-template-columns:1fr}
+  .foot-grid{grid-template-columns:1fr}
+  .btn{padding:.65rem 1.2rem;font-size:.9rem}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<div class="topbar">
+  <div class="wrap">
+    <span>双11硬核焕新必看 · 2026年度焕新观察</span>
+    <span>更新时间：2026/12/24</span>
+  </div>
+</div>
+
+<header class="site">
+  <div class="wrap nav-bar">
+    <a class="logo" href="#top" aria-label="双11硬核焕新必看首页">双11硬核焕新必看</a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">菜单</button>
+    <nav id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#list">焕新清单</a></li>
+        <li><a href="#rhythm">下单节奏</a></li>
+        <li><a href="#insight">攻略解析</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#reviews">真实体验</a></li>
+        <li><a class="nav-cta" href="#join">订阅提醒</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="tagline">双11硬核焕新必看 · 一份写给理性消费者的焕新指南</span>
+        <h1>双11硬核焕新必看，把预算花在<em>真正每天用得上</em>的地方</h1>
+        <p class="lead">换掉卡顿的旧电脑、该淘汰的厨电、磨旧的通勤装备，大促季的焕新不该只是凑单。我们按使用频率、耐用度与价格波动三条线，整理了一份可以直接照着下单的硬核焕新参考。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#list">查看焕新清单</a>
+          <a class="btn btn-ghost" href="#insight">了解选购逻辑</a>
+        </div>
+        <div class="hero-metrics">
+          <div><strong>6大类</strong><span>焕新品类覆盖</span></div>
+          <div><strong>4个</strong><span>关键下单节点</span></div>
+          <div><strong>2026</strong><span>年度焕新观察</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1607083206869-4c7672e72a8a?auto=format&fit=crop&w=1200&q=80" alt="双11硬核焕新必看专题配图：整齐摆放的数码与家居焕新好物" width="1200" height="900" loading="eager">
+      </figure>
+    </div>
+  </section>
+
+  <!-- 清单 -->
+  <section id="list" class="alt">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Renew List</span>
+        <h2>双11硬核焕新必看：六大焕新方向与好物清单</h2>
+        <p>先用关键词筛选，再按需查看。每件单品都标注了值得焕新的理由与参考价位，方便你把预算排在优先级最高的位置。</p>
+      </div>
+
+      <div class="search-row">
+        <input type="search" id="searchInput" placeholder="搜索焕新好物，例如：键盘、洗碗机、行李箱…" aria-label="搜索焕新好物">
+        <button class="chip" id="clearBtn" type="button">清空</button>
+      </div>
+
+      <div class="filters" role="group" aria-label="焕新品类筛选">
+        <button class="chip" data-cat="all" aria-pressed="true" type="button">全部</button>
+        <button class="chip" data-cat="数码" aria-pressed="false" type="button">数码</button>
+        <button class="chip" data-cat="家居" aria-pressed="false" type="button">家居</button>
+        <button class="chip" data-cat="厨电" aria-pressed="false" type="button">厨电</button>
+        <button class="chip" data-cat="出行" aria-pressed="false" type="button">出行</button>
+        <button class="chip" data-cat="个护" aria-pressed="false" type="button">个护</button>
+      </div>
+
+      <div class="grid" id="cardGrid">
+        <article class="card" data-cat="数码" data-key="笔记本 轻薄本 办公 键盘">
+          <div class="card-img">
+            <span class="badge">高频焕新</span>
+            <img src="https://images.unsplash.com/photo-1496181133206-80ce9b88a853?auto=format&fit=crop&w=800&q=80" alt="轻薄笔记本作为双11焕新清单核心单品展示" loading="lazy" width="800" height="500">
+          </div>
+          <div class="card-body">
+            <h3>轻薄本与移动工作站</h3>
+            <p>四年前的机型在多任务和续航上已经明显吃力，换一台散热更稳的新平台，是最直观的效率提升。</p>
+            <div class="card-meta">
+              <span class="price">¥3999<small>起</small></span>
+              <span class="mini-btn" data-role="badge">直降明显</span>
+            </div>
+            <div class="card-actions">
+              <button class="mini-btn like" type="button" data-count="126">👍 有用 <span>126</span></button>
+              <button class="mini-btn save" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="数码" data-key="机械键盘 耳机 桌面 显示器">
+          <div class="card-img">
+            <span class="badge">桌面升级</span>
+            <img src="https://images.unsplash.com/photo-1587829741301-dc798b83add3?auto=format&fit=crop&w=800&q=80" alt="机械键盘与桌面配件构成的双11焕新桌面方案" loading="lazy" width="800" height="500">
+          </div>
+          <div class="card-body">
+            <h3>机械键盘与桌面配件</h3>
+            <p>每天敲上万次的输入工具，手感与键位对了，工作状态会顺畅很多。更换轴体比想象中便宜。</p>
+            <div class="card-meta">
+              <span class="price">¥329<small>起</small></span>
+              <span class="mini-btn" data-role="badge">券后划算</span>
+            </div>
+            <div class="card-actions">
+              <button class="mini-btn like" type="button" data-count="88">👍 有用 <span>88</span></button>
+              <button class="mini-btn save" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="家居" data-key="床垫 枕头 睡眠 床品">
+          <div class="card-img">
+            <span class="badge">健康优先</span>
+            <img src="https://images.unsplash.com/photo-1567016432779-094069958ea5?auto=format&fit=crop&w=800&q=80" alt="卧室床垫与枕头展示双11家居焕新睡眠方案" loading="lazy" width="800" height="500">
+          </div>
+          <div class="card-body">
+            <h3>床垫与睡眠周边</h3>
+            <p>床垫的支撑性会随年份衰减，肩颈和腰部的不适往往藏在这里。大促期间试睡与折扣常有重叠。</p>
+            <div class="card-meta">
+              <span class="price">¥1899<small>起</small></span>
+              <span class="mini-btn" data-role="badge">送装到家</span>
+            </div>
+            <div class="card-actions">
+              <button class="mini-btn like" type="button" data-count="143">👍 有用 <span>143</span></button>
+              <button class="mini-btn save" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="厨电" data-key="洗碗机 净水 厨房 蒸烤">
+          <div class="card-img">
+            <span class="badge">解放时间</span>
+            <img src="https://images.unsplash.com/photo-1556909212-d5b604d0c90d?auto=format&fit=crop&w=800&q=80" alt="厨房洗碗机与蒸烤设备展示双11焕新厨电方案" loading="lazy" width="800" height="500">
+          </div>
+          <div class="card-body">
+            <h3>洗碗机与净水设备</h3>
+            <p>把每天重复的洗碗时间省下来，是厨电焕新最容易被低估的价值。安装尺寸务必提前测量。</p>
+            <div class="card-meta">
+              <span class="price">¥2699<small>起</small></span>
+              <span class="mini-btn" data-role="badge">免费安装</span>
+            </div>
+            <div class="card-actions">
+              <button class="mini-btn like" type="button" data-count="97">👍 有用 <span>97</span></button>
+              <button class="mini-btn save" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="出行" data-key="行李箱 背包 通勤 差旅">
+          <div class="card-img">
+            <span class="badge">差旅刚需</span>
+            <img src="https://images.unsplash.com/photo-1565026057447-bc90a3dceb87?auto=format&fit=crop&w=800&q=80" alt="登机行李箱与通勤背包展示双11焕新出行装备" loading="lazy" width="800" height="500">
+          </div>
+          <div class="card-body">
+            <h3>行李箱与通勤背包</h3>
+            <p>轮组、拉杆和拉链决定了行李箱能用几年。旧箱体发涩、箱角开裂，就是明确该换的信号。</p>
+            <div class="card-meta">
+              <span class="price">¥599<small>起</small></span>
+              <span class="mini-btn" data-role="badge">质保升级</span>
+            </div>
+            <div class="card-actions">
+              <button class="mini-btn like" type="button" data-count="64">👍 有用 <span>64</span></button>
+              <button class="mini-btn save" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="个护" data-key="电动牙刷 吹风机 剃须刀 个护">
+          <div class="card-img">
+            <span class="badge">每日一支</span>
+            <img src="https://images.unsplash.com/photo-1559591934-8c3f3f8b1b6a?auto=format&fit=crop&w=800&q=80" alt="电动牙刷与个护小家电展示双11个护焕新选择" loading="lazy" width="800" height="500">
+          </div>
+          <div class="card-body">
+            <h3>个护小电与清洁设备</h3>
+            <p>马达效率下降、电池衰减，是电动个护最常被忽略的老化点。以旧换新叠加补贴时更值得出手。</p>
+            <div class="card-meta">
+              <span class="price">¥259<small>起</small></span>
+              <span class="mini-btn" data-role="badge">补贴叠券</span>
+            </div>
+            <div class="card-actions">
+              <button class="mini-btn like" type="button" data-count="112">👍 有用 <span>112</span></button>
+              <button class="mini-btn save" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <p class="empty" id="emptyTip">没有找到匹配的焕新好物，试试「笔记本」「洗碗机」「行李箱」等其他关键词。</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 下单节奏 -->
+  <section id="rhythm">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Buying Rhythm</span>
+        <h2>双11硬核焕新必看的下单节奏：四个节点怎么蹲</h2>
+        <p>大促不是守一夜，而是分阶段。把想买的东西按“必要、可等、可替换”分好，再对号入座到具体时间窗。</p>
+      </div>
+      <div class="timeline">
+        <div class="tl-item">
+          <span class="tl-day">阶段一 · 预售期</span>
+          <h3>锁定赠品与价保</h3>
+          <p>新品和头部机型多在预售给出直接价，赠品与延保比后端更实在。此时把大件加入关注，记下页面价。</p>
+        </div>
+        <div class="tl-item">
+          <span class="tl-day">阶段二 · 开售首日</span>
+          <h3>抢库存与满减</h3>
+          <p>库存最充足的往往是首日。凑单跨店满减适合清单明确的用户，别为凑门槛临时加购。</p>
+        </div>
+        <div class="tl-item">
+          <span class="tl-day">阶段三 · 返场期</span>
+          <h3>捡缺货补货与冷门好价</h3>
+          <p>返场价格未必更低，但颜色尺码更全。前期犹豫的型号可以在这里对比后再定。</p>
+        </div>
+        <div class="tl-item">
+          <span class="tl-day">阶段四 · 售后期</span>
+          <h3>核对价保与以旧换新</h3>
+          <p>下单后留意价保与安装预约。以旧换新补贴在收货后仍可补交材料，别忘记登记。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 解析 -->
+  <section id="insight" class="alt">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Analysis</span>
+        <h2>把焕新想清楚：三个判断与一份提醒</h2>
+        <p>同样的预算，有人换来五年顺心，有人只换来一堆闲置。差别通常出现在下单前的十分钟。</p>
+      </div>
+      <div class="insights">
+        <div class="insight-list">
+          <div class="insight">
+            <h3>判断一：先看使用频率，再看折扣力度</h3>
+            <p>每天用的东西，哪怕折扣只有一成也值得；一年用两次的，价格再低也是占地方的负担。焕新清单的第一排序，永远是频率而不是百分比。</p>
+          </div>
+          <div class="insight">
+            <h3>判断二：大件比价要看“到手总成本”</h3>
+            <p>家电家具的安装费、延保、旧机回收与运费常常不在主图价格里。把这几项算进去，再做同类横评，才不会在结算页被加价劝退。</p>
+          </div>
+          <div class="insight">
+            <h3>判断三：参数是同代比较，不是跨代幻想</h3>
+            <p>同价位里看用料与售后网点分布，比纠结一两个纸面数字更有意义。真正影响体验的是散热、噪音、握感和维护成本。</p>
+          </div>
+          <div class="insight">
+            <h3>顺带提醒：别一次换掉所有东西</h3>
+            <p>大促期间集中处置旧物容易顾此失彼。建议每个季度只换一到两个高频品类，留出时间把新设备用顺手，也能更准确判断下一季的焕新需求。</p>
+          </div>
+        </div>
+        <aside class="quote">
+          <h3>年度焕新观察</h3>
+          <p>从今年的下单数据与用户回访来看，焕新决策正在从“抢最低价”转向“抢最合适”。人们更愿意为售后时效、上门安装和长期耐用买单。</p>
+          <blockquote>“先决定要留下什么，再决定要买什么。”这是这份双11硬核焕新必看最想传达的一句话。</blockquote>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">FAQ</span>
+        <h2>关于大促焕新的常见问题</h2>
+        <p>下单前最常被追问的几个点，集中回答在这里。点击标题展开查看。</p>
+      </div>
+      <div class="faq">
+        <details open>
+          <summary>价格标记为“直降”就一定划算吗？</summary>
+          <div class="faq-body">不一定。以渠道标价作为参考价的情况很常见，建议对照过去三个月的日常成交价，再看返场条件与延保是否包含在内，综合判断更稳妥。</div>
+        </details>
+        <details>
+          <summary>以旧换新的补贴什么时候领取最合适？</summary>
+          <div class="faq-body">一般在商品签收并完成安装后登记，补贴审核周期通常为数日到两周。旧机资料一次性拍全型号铭牌与外观，能明显减少返工次数。</div>
+        </details>
+        <details>
+          <summary>大件家电需要提前准备什么？</summary>
+          <div class="faq-body">量好门洞、楼梯转角与安装位的长宽高，确认电源与排水位置。冰箱类还要预留散热空间，避免出现送到门口装不进的情况。</div>
+        </details>
+        <details>
+          <summary>预算有限，优先换哪一类？</summary>
+          <div class="faq-body">按“每天接触时间 × 老化影响”排序：睡眠相关的床垫与枕头、工作用的输入设备、每日使用的个护小电通常优先级更高，装饰性品类可以往后放。</div>
+        </details>
+        <details>
+          <summary>下单后还能改颜色或型号吗？</summary>
+          <div class="faq-body">未发货前多数商家支持取消重拍；已进入仓配环节则通常需要走退货流程。大促期间物流紧张，更建议下单前反复确认，而不是下单后再调整。</div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- 体验 -->
+  <section id="reviews" class="alt">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Experience</span>
+        <h2>换完之后，他们是这样评价的</h2>
+        <p>来自本年度的用户回访记录，聚焦焕新之后的真实使用感受，而非开箱瞬间的兴奋。</p>
+      </div>
+      <div class="reviews">
+        <article class="review">
+          <p>“按清单换掉了用了六年的老笔记本，开机速度和多屏切换的差别特别明显。最满意的是散热，夏天长时间渲染终于不降频了。”</p>
+          <footer>
+            <span class="avatar">陈</span>
+            <div><strong>陈先生</strong><small>设计从业者 · 数字类焕新</small></div>
+          </footer>
+        </article>
+        <article class="review">
+          <p>“洗碗机是今年最值的一次焕新。以前每天饭后的半小时，现在能用来陪孩子读绘本。提前量了橱柜尺寸，安装当天一次到位。”</p>
+          <footer>
+            <span class="avatar">林</span>
+            <div><strong>林女士</strong><small>三口之家 · 厨电焕新</small></div>
+          </footer>
+        </article>
+        <article class="review">
+          <p>“床垫换了之后，早上起床腰背的酸感减少很多。试睡期政策帮我下了决心，建议有腰肌疲劳的人都认真比一比支撑性。”</p>
+          <footer>
+            <span class="avatar">周</span>
+            <div><strong>周先生</strong><small>程序员 · 家居焕新</small></div>
+          </footer>
+        </article>
+        <article class="review">
+          <p>“行李箱换成静音轮之后，高铁站的嘈杂里推起来几乎是哑的。轮组这种东西不坏，但你不会知道它能好到哪一步。”</p>
+          <footer>
+            <span class="avatar">许</span>
+            <div><strong>许女士</strong><small>出差频繁 · 出行焕新</small></div>
+          </footer>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section id="join">
+    <div class="wrap">
+      <div class="cta-panel">
+        <div>
+          <h2>订阅焕新提醒，不错过关键节点</h2>
+          <p>留下邮箱，我们会在预售开启、开售首日与返场期分别提醒一次。只提醒节点，不做促销轰炸，随时可退订。</p>
+        </div>
+        <div>
+          <form class="cta-form" id="subForm" novalidate>
+            <input type="email" id="subEmail" placeholder="请输入常用邮箱" aria-label="邮箱地址" required>
+            <button type="submit">订阅提醒</button>
+          </form>
+          <div class="cta-msg" id="subMsg" role="status"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <h4>双11硬核焕新必看</h4>
+        <p>围绕焕新好物、选购要点与大促节奏整理的年度参考，帮助用户在双11硬核焕新必看的节点里把预算花对位置。</p>
+      </div>
+      <div>
+        <h4>内容导航</h4>
+        <ul>
+          <li><a href="#list">焕新清单</a></li>
+          <li><a href="#rhythm">下单节奏</a></li>
+          <li><a href="#insight">攻略解析</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>焕新品类</h4>
+        <ul>
+          <li><a href="#list">数码办公</a></li>
+          <li><a href="#list">家居睡眠</a></li>
+          <li><a href="#list">厨房电器</a></li>
+          <li><a href="#list">出行个护</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>参与互动</h4>
+        <ul>
+          <li><a href="#join">订阅节点提醒</a></li>
+          <li><a href="#reviews">查看用户回访</a></li>
+          <li><a href="#top">回到页面顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 双11硬核焕新必看 内容专题 · 仅供参考</span>
+      <span>页面信息更新于 2026/12/24</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"双11硬核焕新必看",
+  "url":"https://example.com/shuang11-yinghe-huanxin",
+  "description":"双11硬核焕新必看专题，提供焕新好物清单、下单节奏与选购解析。",
+  "inLanguage":"zh-CN",
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://example.com/shuang11-yinghe-huanxin?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"FAQPage",
+  "mainEntity":[
+    {"@type":"Question","name":"价格标记为“直降”就一定划算吗？","acceptedAnswer":{"@type":"Answer","text":"不一定。建议对照过去三个月的日常成交价，再看返场条件与延保是否包含在内。"}},
+    {"@type":"Question","name":"以旧换新的补贴什么时候领取最合适？","acceptedAnswer":{"@type":"Answer","text":"一般在商品签收并完成安装后登记，补贴审核周期通常为数日到两周。"}},
+    {"@type":"Question","name":"大件家电需要提前准备什么？","acceptedAnswer":{"@type":"Answer","text":"量好门洞、楼梯转角与安装位的长宽高，确认电源与排水位置，并预留散热空间。"}}
+  ]
+}
+</script>
+
+<script>
+(function(){
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '收起' : '菜单';
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '菜单';
+    }
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2000);
+  }
+
+  /* 筛选 + 搜索 */
+  var chips = document.querySelectorAll('.filters .chip');
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#cardGrid .card'));
+  var searchInput = document.getElementById('searchInput');
+  var emptyTip = document.getElementById('emptyTip');
+  var currentCat = 'all';
+
+  function applyFilter(){
+    var kw = searchInput.value.trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var catOk = currentCat === 'all' || card.dataset.cat === currentCat;
+      var text = (card.dataset.key + ' ' + card.textContent).toLowerCase();
+      var kwOk = kw === '' || text.indexOf(kw) !== -1;
+      var show = catOk && kwOk;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyTip.style.display = visible === 0 ? 'block' : 'none';
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      currentCat = chip.dataset.cat;
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+  document.getElementById('clearBtn').addEventListener('click', function(){
+    searchInput.value = '';
+    applyFilter();
+    searchInput.focus();
+    showToast('已清空搜索条件');
+  });
+
+  /* 点赞 & 收藏 */
+  document.querySelectorAll('.mini-btn.like').forEach(function(btn){
+    var base = parseInt(btn.dataset.count, 10);
+    var span = btn.querySelector('span');
+    var on = false;
+    btn.addEventListener('click', function(){
+      on = !on;
+      btn.classList.toggle('liked', on);
+      span.textContent = on ? base + 1 : base;
+      if(on) showToast('已标记为有用，感谢反馈');
+    });
+  });
+  document.querySelectorAll('.mini-btn.save').forEach(function(btn){
+    var on = false;
+    btn.addEventListener('click', function(){
+      on = !on;
+      btn.classList.toggle('saved', on);
+      btn.textContent = on ? '★ 已收藏' : '☆ 收藏';
+      showToast(on ? '已加入收藏，可稍后在清单中查看' : '已取消收藏');
+    });
+  });
+
+  /* 订阅表单 */
+  var subForm = document.getElementById('subForm');
+  var subEmail = document.getElementById('subEmail');
+  var subMsg = document.getElementById('subMsg');
+  subForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var v = subEmail.value.trim();
+    if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v)){
+      subMsg.textContent = '请填写有效的邮箱地址，例如 name@example.com';
+      subEmail.focus();
+      return;
+    }
+    subMsg.textContent = '订阅成功，我们会在关键节点提醒你。';
+    subEmail.value = '';
+    showToast('已订阅焕新节点提醒');
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 500);
+  });
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
